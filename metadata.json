@@ -1,0 +1,6 @@
+{
+  "name": "Global Distributor Portal",
+  "description": "A premium, modern corporate platform for global logistics, trusted distribution, and enterprise supply chain solutions.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
